@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0090-subsets-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/therahulexe/leetcode-submisssions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0486-predict-the-winner](https://github.com/therahulexe/leetcode-submisssions/tree/master/0486-predict-the-winner) |
 | [0835-image-overlap](https://github.com/therahulexe/leetcode-submisssions/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/therahulexe/leetcode-submisssions/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/1140-stone-game-ii) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/therahulexe/leetcode-submisssions/tree/master/0069-sqrtx) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/therahulexe/leetcode-submisssions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0486-predict-the-winner](https://github.com/therahulexe/leetcode-submisssions/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/therahulexe/leetcode-submisssions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/therahulexe/leetcode-submisssions/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/1140-stone-game-ii) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/therahulexe/leetcode-submisssions/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/therahulexe/leetcode-submisssions/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/therahulexe/leetcode-submisssions/tree/master/0115-distinct-subsequences) |
+| [0486-predict-the-winner](https://github.com/therahulexe/leetcode-submisssions/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/therahulexe/leetcode-submisssions/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/1140-stone-game-ii) |
@@ -493,6 +496,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/therahulexe/leetcode-submisssions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0044-wildcard-matching](https://github.com/therahulexe/leetcode-submisssions/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/therahulexe/leetcode-submisssions/tree/master/0050-powx-n) |
+| [0486-predict-the-winner](https://github.com/therahulexe/leetcode-submisssions/tree/master/0486-predict-the-winner) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -506,6 +510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Game Theory
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/therahulexe/leetcode-submisssions/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/therahulexe/leetcode-submisssions/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/therahulexe/leetcode-submisssions/tree/master/1406-stone-game-iii) |
@@ -536,6 +541,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Minimax
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/therahulexe/leetcode-submisssions/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/therahulexe/leetcode-submisssions/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/therahulexe/leetcode-submisssions/tree/master/1406-stone-game-iii) |
@@ -556,6 +562,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Zero-Sum Game
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/therahulexe/leetcode-submisssions/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/therahulexe/leetcode-submisssions/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/therahulexe/leetcode-submisssions/tree/master/1406-stone-game-iii) |

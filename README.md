@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2097-valid-arrangement-of-pairs](https://github.com/therahulexe/leetcode-submisssions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/therahulexe/leetcode-submisssions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/therahulexe/leetcode-submisssions/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/therahulexe/leetcode-submisssions/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/therahulexe/leetcode-submisssions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/therahulexe/leetcode-submisssions/tree/master/2747-count-zero-request-servers) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/therahulexe/leetcode-submisssions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/therahulexe/leetcode-submisssions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/therahulexe/leetcode-submisssions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/therahulexe/leetcode-submisssions/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/therahulexe/leetcode-submisssions/tree/master/2409-count-days-spent-together) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/therahulexe/leetcode-submisssions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/therahulexe/leetcode-submisssions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/therahulexe/leetcode-submisssions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/therahulexe/leetcode-submisssions/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
 | ------- |
@@ -195,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/therahulexe/leetcode-submisssions/tree/master/0049-group-anagrams) |
 | [1357-apply-discount-every-n-orders](https://github.com/therahulexe/leetcode-submisssions/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/therahulexe/leetcode-submisssions/tree/master/1386-cinema-seat-allocation) |
+| [2301-match-substring-after-replacement](https://github.com/therahulexe/leetcode-submisssions/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/therahulexe/leetcode-submisssions/tree/master/2747-count-zero-request-servers) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/therahulexe/leetcode-submisssions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |

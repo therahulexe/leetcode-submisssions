@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/therahulexe/leetcode-submisssions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/therahulexe/leetcode-submisssions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/therahulexe/leetcode-submisssions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/therahulexe/leetcode-submisssions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/therahulexe/leetcode-submisssions/tree/master/0054-spiral-matrix) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/therahulexe/leetcode-submisssions/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/therahulexe/leetcode-submisssions/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/therahulexe/leetcode-submisssions/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/therahulexe/leetcode-submisssions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/therahulexe/leetcode-submisssions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/therahulexe/leetcode-submisssions/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/therahulexe/leetcode-submisssions/tree/master/0066-plus-one) |
@@ -410,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/therahulexe/leetcode-submisssions/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/therahulexe/leetcode-submisssions/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/therahulexe/leetcode-submisssions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/therahulexe/leetcode-submisssions/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/therahulexe/leetcode-submisssions/tree/master/0079-word-search) |
 | [0835-image-overlap](https://github.com/therahulexe/leetcode-submisssions/tree/master/0835-image-overlap) |

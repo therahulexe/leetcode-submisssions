@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/therahulexe/leetcode-submisssions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/therahulexe/leetcode-submisssions/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/therahulexe/leetcode-submisssions/tree/master/0057-insert-interval) |
+| [0063-unique-paths-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/therahulexe/leetcode-submisssions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/therahulexe/leetcode-submisssions/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/therahulexe/leetcode-submisssions/tree/master/0079-word-search) |
@@ -418,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/therahulexe/leetcode-submisssions/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/therahulexe/leetcode-submisssions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/therahulexe/leetcode-submisssions/tree/master/0054-spiral-matrix) |
+| [0063-unique-paths-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/therahulexe/leetcode-submisssions/tree/master/0079-word-search) |
 | [0835-image-overlap](https://github.com/therahulexe/leetcode-submisssions/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/therahulexe/leetcode-submisssions/tree/master/1254-number-of-closed-islands) |
@@ -451,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/therahulexe/leetcode-submisssions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/therahulexe/leetcode-submisssions/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/therahulexe/leetcode-submisssions/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0063-unique-paths-ii) |
 | [0091-decode-ways](https://github.com/therahulexe/leetcode-submisssions/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/therahulexe/leetcode-submisssions/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/therahulexe/leetcode-submisssions/tree/master/0115-distinct-subsequences) |

@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/therahulexe/leetcode-submisssions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/therahulexe/leetcode-submisssions/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/therahulexe/leetcode-submisssions/tree/master/0057-insert-interval) |
+| [0059-spiral-matrix-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/therahulexe/leetcode-submisssions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/therahulexe/leetcode-submisssions/tree/master/0075-sort-colors) |
@@ -424,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/therahulexe/leetcode-submisssions/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/therahulexe/leetcode-submisssions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/therahulexe/leetcode-submisssions/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/therahulexe/leetcode-submisssions/tree/master/0079-word-search) |
 | [0835-image-overlap](https://github.com/therahulexe/leetcode-submisssions/tree/master/0835-image-overlap) |
@@ -538,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/therahulexe/leetcode-submisssions/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/therahulexe/leetcode-submisssions/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/therahulexe/leetcode-submisssions/tree/master/0067-add-binary) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/therahulexe/leetcode-submisssions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/therahulexe/leetcode-submisssions/tree/master/2243-calculate-digit-sum-of-a-string) |

@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/therahulexe/leetcode-submisssions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/therahulexe/leetcode-submisssions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/therahulexe/leetcode-submisssions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/therahulexe/leetcode-submisssions/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/therahulexe/leetcode-submisssions/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0090-subsets-ii) |
@@ -397,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/therahulexe/leetcode-submisssions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/therahulexe/leetcode-submisssions/tree/master/0077-combinations) |
+| [0078-subsets](https://github.com/therahulexe/leetcode-submisssions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/therahulexe/leetcode-submisssions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/therahulexe/leetcode-submisssions/tree/master/0093-restore-ip-addresses) |
@@ -450,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/therahulexe/leetcode-submisssions/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/therahulexe/leetcode-submisssions/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/therahulexe/leetcode-submisssions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0090-subsets-ii) |
 | [1386-cinema-seat-allocation](https://github.com/therahulexe/leetcode-submisssions/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/therahulexe/leetcode-submisssions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |

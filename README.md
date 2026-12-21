@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/therahulexe/leetcode-submisssions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/therahulexe/leetcode-submisssions/tree/master/0066-plus-one) |
+| [0074-search-a-2d-matrix](https://github.com/therahulexe/leetcode-submisssions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/therahulexe/leetcode-submisssions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/therahulexe/leetcode-submisssions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/therahulexe/leetcode-submisssions/tree/master/0079-word-search) |
@@ -404,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/therahulexe/leetcode-submisssions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/therahulexe/leetcode-submisssions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/therahulexe/leetcode-submisssions/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/therahulexe/leetcode-submisssions/tree/master/0074-search-a-2d-matrix) |
 | [1201-ugly-number-iii](https://github.com/therahulexe/leetcode-submisssions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/therahulexe/leetcode-submisssions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/therahulexe/leetcode-submisssions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -467,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/therahulexe/leetcode-submisssions/tree/master/0064-minimum-path-sum) |
+| [0074-search-a-2d-matrix](https://github.com/therahulexe/leetcode-submisssions/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/therahulexe/leetcode-submisssions/tree/master/0079-word-search) |
 | [0835-image-overlap](https://github.com/therahulexe/leetcode-submisssions/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/therahulexe/leetcode-submisssions/tree/master/1254-number-of-closed-islands) |

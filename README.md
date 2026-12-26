@@ -353,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0100-same-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/therahulexe/leetcode-submisssions/tree/master/0199-binary-tree-right-side-view) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/therahulexe/leetcode-submisssions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/therahulexe/leetcode-submisssions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -365,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0100-same-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/therahulexe/leetcode-submisssions/tree/master/0199-binary-tree-right-side-view) |
 | [0672-bulb-switcher-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/therahulexe/leetcode-submisssions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -387,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0100-same-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/therahulexe/leetcode-submisssions/tree/master/0199-binary-tree-right-side-view) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/therahulexe/leetcode-submisssions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Sorting
@@ -600,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0100-same-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/therahulexe/leetcode-submisssions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/therahulexe/leetcode-submisssions/tree/master/0199-binary-tree-right-side-view) |
 | [0672-bulb-switcher-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/therahulexe/leetcode-submisssions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |

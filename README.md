@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/therahulexe/leetcode-submisssions/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/therahulexe/leetcode-submisssions/tree/master/0115-distinct-subsequences) |
 | [0940-distinct-subsequences-ii](https://github.com/therahulexe/leetcode-submisssions/tree/master/0940-distinct-subsequences-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/therahulexe/leetcode-submisssions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/therahulexe/leetcode-submisssions/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/therahulexe/leetcode-submisssions/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/therahulexe/leetcode-submisssions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/therahulexe/leetcode-submisssions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [1357-apply-discount-every-n-orders](https://github.com/therahulexe/leetcode-submisssions/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/therahulexe/leetcode-submisssions/tree/master/1386-cinema-seat-allocation) |
+| [1796-second-largest-digit-in-a-string](https://github.com/therahulexe/leetcode-submisssions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/therahulexe/leetcode-submisssions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/therahulexe/leetcode-submisssions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/therahulexe/leetcode-submisssions/tree/master/2295-replace-elements-in-an-array) |
